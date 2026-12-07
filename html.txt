@@ -3,7 +3,7 @@
   <head>
   <title>Our Class</title>
   </head>
-  <body bgcolor="Yellow">
+  <body bgcolor="black">
     <h1>First html code</h1>
     <p>In the class</p>
     <img src="Screenshot 2026-12-02 at 11.17.00 PM.png" width="300" height="200"/>
